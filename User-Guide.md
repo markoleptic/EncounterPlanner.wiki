@@ -1,14 +1,10 @@
-# User Guide
-
-## Introduction
-
-### Console Commands
+# Console Commands
 
 -   `ep`: Opens the [Main Window](#main-window).
 -   `ep options`: Open the [Preferences](#preferences) window.
 -   `ep minimap`: Toggles showing the minimap icon.
 
-## Main Window
+# Main Window
 
 The **Main Window** is composed of the following:
 
@@ -18,22 +14,22 @@ The **Main Window** is composed of the following:
 -   [Assignment Timeline](#assignment-timeline)
 -   [Status Bar](#status-bar)
 
-## Menu Bar
+# Menu Bar
 
-### Plan
+## Plan
 
-#### New Plan
+### New Plan
 
 Displays the **Create New Plan** dialog.
 
 -   **Boss**: The boss to create the plan for. This can be changed later.
 -   **Plan Name**: Unique name for the plan.
 
-#### Duplicate Plan
+### Duplicate Plan
 
 Duplicates the current plan with a unique name.
 
-#### Import
+### Import
 
 One of the benefits of using Encounter Planner is not dealing with note syntax anymore, but you can still import notes from other addons or tools such as MRT, Viserio Cooldowns, or Viserio healing spreadsheets.
 The boss will automatically be determined if any combat log events exist:
@@ -142,15 +138,15 @@ This is the spell and/or text being assigned to the **Assignee(s)**.
 {time:1:30,SAR:450483:2} class:evoker {spell:6262}{text}Use Healthstone {6262}{/text}
 ```
 
-#### Export Current Plan
+### Export Current Plan
 
 Displays the **Export** window. This can be used to copy the plan assignments to an MRT note.
 
-#### Delete Current Plan
+### Delete Current Plan
 
 Displays a confirmation dialog, and if confirmed, deletes the current plan.
 
-### Boss
+## Boss
 
 **Change Boss**:
 Selecting a boss from this dropdown menu will do one of the following:
@@ -185,7 +181,7 @@ These settings are unique to each plan.
 Selecting a boss spell from this dropdown hides it from the boss timeline.
 Assignments that rely on the boss spell are not be affected.
 
-### Roster
+## Roster
 
 Clicking this button opens the **Roster Editor**.
 
@@ -204,17 +200,17 @@ Clicking this button opens the **Roster Editor**.
     -   **Fill From Shared Roster**: Adds all roster members from the **Current Plan Roster** into the **Shared Roster**, if they are not already present.
     -   **Import Current Party/Raid Group**: Adds all characters in the current party or raid group to the **Shared Roster**.
 
-### Preferences
+## Preferences
 
 Clicking this button opens the **Preferences** window.
 All of the settings in this menu are independent of plans.
 
-#### Cooldown Overrides
+### Cooldown Overrides
 
 If the cooldown durations obtained using the WoW API don't match reality, you can set custom spell cooldown durations using this menu.
 These durations are used in place of the default to draw the [Spell Cooldown Durations](#view), if enabled.
 
-#### Keybindings
+### Keybindings
 
 **Assignment**:
 
@@ -240,7 +236,7 @@ These durations are used in place of the default to draw the [Spell Cooldown Dur
     Zooms in horizontally on the timeline.
     Default value is `Ctrl + Mouse Scroll`.
 
-#### Reminder
+### Reminder
 
 **Enable Reminders**:
 Whether to enable reminders for assignments.
@@ -430,7 +426,7 @@ The sound to play at the end of the countdown.
 Clears all saved trusted characters.
 You will see a confirmation dialog each time a non-trusted character sends a plan to you.
 
-#### View
+### View
 
 **Preferred Number of Assignments to Show**:
 The assignment timeline will attempt to expand or shrink to show this many rows.
@@ -453,7 +449,7 @@ The boss ability timeline will attempt to expand or shrink to show this many row
 **Show Spell Cooldown Duration**:
 Whether to show textures representing player spell cooldown durations.
 
-#### Profile
+### Profile
 
 **Current Profile**:
 The currently active profile, where all plans, rosters, and preferences are saved.
@@ -470,7 +466,7 @@ Copies the settings from an existing profile into the **Current Profile**.
 **Delete a Profile**:
 Displays a confirmation dialog, and if confirmed, deletes the selected profile from the database.
 
-## Current Plan Bar
+# Current Plan Bar
 
 **Current Plan**:
 The currently active plan.
@@ -498,12 +494,12 @@ Sends the **Current Plan** to the party or raid group. Requires group leader or 
 -   The person receiving the plan must either approve the plan to receive it or have the sender saved as a trusted character to automatically receive it.
 -   If a receiver has not yet decided to accept or reject a plan and they are sent subsequent plans, they are placed in a queue.
 
-### External Text
+## External Text
 
 Clicking this button displays the **External Text Editor**. Lines from an imported note that were not assignments are stored as **External Text**.
 **External Text** can be obtained by other addons and WeakAuras using the Encounter Planner API.
 
-## Boss Timeline
+# Boss Timeline
 
 **Boss Abilities** are listed on the left-hand side, with **Boss Ability Cast Bars** drawn on the timeline to the right.
 Each occurrence of a **Boss Ability Cast Bar** increases the **Spell Count** for that spell.
@@ -512,7 +508,7 @@ Each occurrence of a **Boss Ability Cast Bar** increases the **Spell Count** for
 -   Hovering over a **Boss Ability Cast Bar** highlights the bar with a yellow outline and any assignments referencing it (combat log event assignments only).
 -   Dashed yellow vertical lines mark phase transitions, with text indicating the next phase. Typically, the spell nearest the line triggers the transition.
 
-## Assignment Timeline
+# Assignment Timeline
 
 **Assignees** are listed on the left, with **Assignment Spell Icons** drawn on the timeline to the right.
 
@@ -535,7 +531,7 @@ Each occurrence of a **Boss Ability Cast Bar** increases the **Spell Count** for
 -   **Delete Assignee**: Displays a confirmation dialog, and if confirmed, deletes all assignments for the assignee.
 -   **Delete Spell Assignments**: Displays a confirmation dialog, and if confirmed, deletes assignments for a specific spell.
 
-### Assignment Editor
+## Assignment Editor
 
 **Trigger**:
 Defines what activates an assignment.
@@ -595,7 +591,7 @@ Displays a preview of the **Text** that will be shown on Reminders (Messages and
 **Delete Assignment**:
 Deletes the assignment without confirmation.
 
-## Status Bar
+# Status Bar
 
 The **Status Bar** communicates major changes and warnings.
 
