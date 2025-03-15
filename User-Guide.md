@@ -2,6 +2,8 @@ To open the main window, type `/ep` in a chat window or left click on the minima
 
 # Boss Timeline
 
+![BossTimeline](https://github.com/user-attachments/assets/5c4e7ace-b88c-424c-864a-fbde5d0ff468)
+
 **Boss Abilities** are listed on the left-hand side, with **Boss Ability Cast Bars** drawn on the timeline to the right.
 Each occurrence of a **Boss Ability Cast Bar** increases the **Spell Count** for that spell.
 
@@ -10,6 +12,8 @@ Each occurrence of a **Boss Ability Cast Bar** increases the **Spell Count** for
 -   Dashed yellow vertical lines mark phase transitions, with text indicating the next phase. Typically, the spell nearest the line triggers the transition.
 
 # Assignment Timeline
+
+![AssignmentTimeline](https://github.com/user-attachments/assets/a9215ac2-4e18-4469-aeaf-9098c7223f27)
 
 **Add Assignee**:
 Adds the selected assignee to the assignment timeline with an empty assignment.
@@ -24,8 +28,11 @@ Adds the selected assignee to the assignment timeline with an empty assignment.
 **Quick Actions**:
 
 -   **Add an assignment**: Left-click anywhere on the timeline.
+    -   If clicked beside an assignee, a new "Unknown" assignment is created.
+    -   If clicked beside an assignee's spell, a new assignment is created with the matching spell.
 -   **Duplicate an assignment**: `Ctrl + Drag` an **Assignment Spell Icon**.
 -   **Adjust assignment time**: Drag an **Assignment Spell Icon**.
+    -   If the assignment is a combat log event assignment, the drag area is restricted to only after the boss ability.
 -   **Select an assignment**: Click its icon to open the [Assignment Editor](#assignment-editor).
     A yellow outline indicates selection. If the assignment is a combat log event assignment, the **Boss Ability Cast Bar** it references is highlighted.
 
@@ -95,14 +102,63 @@ Displays a preview of the **Text** that will be shown on Reminders (Messages and
 **Delete Assignment**:
 Deletes the assignment without confirmation.
 
+# Current Plan Bar
+
+![CurrentPlanBar](https://github.com/user-attachments/assets/6c1afcb3-59b4-424b-bfd5-b912f47ef668)
+
+### Current Plan
+
+The currently active plan.
+
+-   **Double Click** the dropdown to rename the current plan.
+-   Plans with reminders enabled will display a yellow bell icon next to their name in the dropdown, while plans with reminders disabled will show a desaturated bell icon.
+
+### Designated External Plan
+
+Denotes whether the [External Text](#external-text) of the plan should be made available to other addons or WeakAuras.
+
+-   Each boss must have a unique **Designated External Plan**.
+-   Only the group leader needs to have the correct designation.
+    When the encounter starts, the group leader will automatically send an addon message to everyone in the group so that everyone has the same [External Text](#external-text).
+
+### Plan Reminders
+
+Whether reminders are enabled for the **Current Plan**.
+
+-   This option is disabled when reminders are disabled globally ([Preferences -> Reminders -> Enable Reminders](#reminder))
+
+### Simulate Reminders
+
+Simulates reminders for the **Current Plan**.
+
+-   Some features may be disabled when simulating.
+-   **Enable Reminders for Plan** and [Preferences -> Reminders -> Enable Reminders](#reminder) must be checked for this to have an effect.
+
+### Send Plan to Group
+
+Sends the **Current Plan** to the party or raid group.
+
+-   Requires group leader or group assistant.
+-   The person receiving the plan must either approve the plan to receive it or have the sender saved as a trusted character to automatically receive it.
+-   If a receiver has not yet decided to accept or reject a plan and they are sent subsequent plans, they are placed in a queue.
+
+### External Text
+
+Clicking this button displays the **External Text Editor**.
+
+-   Lines from an imported note that were not assignments are stored as **External Text**.
+-   **External Text** can be obtained by other addons and WeakAuras using the Encounter Planner API.
+
 # Plan Menu Button
 
 ## New Plan
 
 Displays the **Create New Plan** dialog.
 
--   **Boss**: The boss to create the plan for. This can be changed later.
+-   **Boss**: The boss to create the plan for.
+This can be changed later.
 -   **Plan Name**: Unique name for the plan.
+This can be changed later.
 
 ## Duplicate Plan
 
@@ -548,46 +604,7 @@ Copies the settings from an existing profile into the **Current Profile**.
 **Delete a Profile**:
 Displays a confirmation dialog, and if confirmed, deletes the selected profile from the database.
 
-## Current Plan Bar
-
-**Current Plan**:
-The currently active plan.
-
--   **Double Click** the dropdown to rename the current plan.
--   Plans with reminders enabled will display a yellow bell icon next to their name in the dropdown, while plans with reminders disabled will show a desaturated bell icon.
-
-**Designated External Plan**:
-Denotes whether the [External Text](#external-text) of the plan should be made available to other addons or WeakAuras.
-
--   Each boss must have a unique **Designated External Plan**.
--   Only the group leader needs to have the correct designation.
-    When the encounter starts, the group leader will automatically send an addon message to everyone in the group so that everyone has the same [External Text](#external-text).
-
-**Plan Reminders**:
-Whether reminders are enabled for the **Current Plan**.
-
--   This option is disabled when reminders are disabled globally ([Preferences -> Reminders -> Enable Reminders](#reminder))
-
-**Simulate Reminders**:
-Simulates reminders for the **Current Plan**.
-
--   Some features may be disabled when simulating.
--   **Enable Reminders for Plan** and [Preferences -> Reminders -> Enable Reminders](#reminder) must be checked for this to have an effect.
-
-**Send Plan to Group**:
-Sends the **Current Plan** to the party or raid group.
-
--   Requires group leader or group assistant.
--   The person receiving the plan must either approve the plan to receive it or have the sender saved as a trusted character to automatically receive it.
--   If a receiver has not yet decided to accept or reject a plan and they are sent subsequent plans, they are placed in a queue.
-
-**External Text**:
-Clicking this button displays the **External Text Editor**.
-
--   Lines from an imported note that were not assignments are stored as **External Text**.
--   **External Text** can be obtained by other addons and WeakAuras using the Encounter Planner API.
-
-## Status Bar
+# Status Bar
 
 The **Status Bar** communicates major changes and warnings.
 
@@ -621,5 +638,5 @@ The **Status Bar** communicates major changes and warnings.
 # Console Commands
 
 -   `ep`: Opens the main window.
--   `ep options`: Open the [Preferences](#preferences) window.
+-   `ep options`: Open the [Preferences](#preferences-menu-button) window.
 -   `ep minimap`: Toggles showing the minimap icon.
