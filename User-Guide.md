@@ -470,7 +470,8 @@ Displays a confirmation dialog, and if confirmed, deletes the selected profile f
 
 **Current Plan**:
 The currently active plan.
-Plans with reminders enabled will display a yellow bell icon next to their name in the dropdown, while plans with reminders disabled will show a desaturated bell icon.
+-   **Double Click** the dropdown to rename the current plan.
+-   Plans with reminders enabled will display a yellow bell icon next to their name in the dropdown, while plans with reminders disabled will show a desaturated bell icon.
 
 **Designated External Plan**:
 Denotes whether the [External Text](#external-text) of the plan should be made available to other addons or WeakAuras.
