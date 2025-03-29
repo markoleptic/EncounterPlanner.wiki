@@ -54,6 +54,7 @@ Defines what activates an assignment.
     -   **Spell Cast Start** (SPELL_CAST_START)
     -   **Spell Aura Applied** (SPELL_AURA_APPLIED)
     -   **Spell Aura Removed** (SPELL_AURA_REMOVED)
+    -   **Unit Died** (UNIT_DIED)
 
 **Time**:
 
@@ -156,9 +157,9 @@ Clicking this button displays the **External Text Editor**.
 Displays the **Create New Plan** dialog.
 
 -   **Boss**: The boss to create the plan for.
-This can be changed later.
+    This can be changed later.
 -   **Plan Name**: Unique name for the plan.
-This can be changed later.
+    This can be changed later.
 
 ## Duplicate Plan
 
@@ -365,7 +366,7 @@ These durations are used in place of the default to draw the [Spell Cooldown Dur
 ### Timeline
 
 -   **Pan**:
-    Pans the timeline to the left and right when holding this key..
+    Pans the timeline to the left and right when holding this key.
     Default value is `Right Click`.
 -   **Scroll**:
     Scrolls the timeline up and down.
