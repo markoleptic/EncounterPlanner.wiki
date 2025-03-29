@@ -61,6 +61,9 @@ Defines what activates an assignment.
 -   For **Fixed Time**, this is from encounter start.
 -   For **Combat Log Event** this is from the event time.
 
+> [!NOTE]  
+> The **Time** coincides with the end of reminder countdowns. Make sure combat log event assignments have sufficient space from their event triggers so that reminders are not clipped.
+
 **Assignee**:
 To whom the assignment is assigned to:
 
@@ -69,7 +72,7 @@ To whom the assignment is assigned to:
 
 **Spell**:
 If checked, the assignment will be associated with a spell.
-This doesn't do anything other than update the default text.
+This does not do anything other than update the default text.
 
 **Target**:
 If enabled, highlights the target's raid frame at assignment time.
@@ -194,7 +197,7 @@ The **Time** section determines what triggers an assignment and specifies one of
 -   A time relative to the start of the encounter
 -   A time relative to a combat log event
 
-> [!NOTE]  
+> [!TIP]  
 > Phase based assignments are not currently supported. However, combat log event assignments can accomplish the same thing.
 
 **Time Relative to the Start of the Encounter**
@@ -346,7 +349,7 @@ All of the settings in this menu are independent of plans.
 
 ## Cooldown Overrides
 
-If the cooldown durations obtained using the WoW API don't match reality, you can set custom spell cooldown durations using this menu.
+If the cooldown durations obtained using the WoW API do not match reality, you can set custom spell cooldown durations using this menu.
 These durations are used in place of the default to draw the [Spell Cooldown Durations](#view), if enabled.
 
 ## Keybindings
@@ -635,6 +638,26 @@ The **Status Bar** communicates major changes and warnings.
         -   Resolved hidden assignments.
     -   Detected overlapping assignments.
     -   Failed to update assignments (unexpected behavior).
+
+# Clear Status Bar
+
+Clears all messages in the [Status Bar](#status-bar).
+
+# Tutorial
+
+Opens the interactive tutorial.
+
+If you reached the step in the tutorial where you create a plan, the current plan will be changed to it.
+Your progress in the tutorial is saved so that you can resume where you left off as long as you still have the tutorial plan.
+
+# User Guide
+
+Opens a window with a link to this page. Pressing `Ctrl + C` will copy the link and close the window.
+
+# Discord
+
+Opens a window with a link to the [Encounter Planner Discord](https://discord.gg/9bmH43JSzy).
+Pressing `Ctrl + C` will copy the link and close the window.
 
 # Console Commands
 
