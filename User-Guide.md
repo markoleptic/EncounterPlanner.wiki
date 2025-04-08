@@ -327,20 +327,27 @@ Assignments that rely on the boss spell are not be affected.
 
 Opens the **Roster Editor**.
 
--   **Current Plan Roster**:
-    The roster that is unique to the plan. To assign players to assignments in the plan, this roster must contain their name.
-    The **Add Assignee -> Individual** menu is populated from this list.
+**Current Plan Roster**:
+The roster that is unique to the plan. To assign players to assignments in the plan, this roster must contain their name.
+The **Add Assignee -> Individual** menu is populated from this list.
 
-    -   **Update From Shared Roster**: Updates class and role information from the **Shared Roster**. Requires roster members be present in both rosters.
-    -   **Fill From Shared Roster**: Adds all roster members from the **Shared Roster** into the **Current Plan Roster**, if they are not already present.
-    -   **Import Current Party/Raid Group**: Adds all characters in the current party or raid group to the **Current Plan Roster**.
+-   **Update From Shared Roster**:
+    Updates class and role information from the **Shared Roster**. Requires roster members be present in both rosters.
+-   **Fill From Shared Roster**:
+    Adds all roster members from the **Shared Roster** into the **Current Plan Roster**, if they are not already present.
+-   **Import Current Party/Raid Group**:
+    Adds all characters in the current party or raid group to the **Current Plan Roster**.
 
--   **Shared Roster**:
-    This roster can be used to populate plan rosters without adding players individually. It is independent of plans.
+**Shared Roster**:
+This roster can be used to populate plan rosters without adding players individually.
+It is independent of plans.
 
-    -   **Update From Current Plan Roster**: Updates class and role information from the **Current Plan Roster**. Requires roster members be present in both rosters.
-    -   **Fill From Shared Roster**: Adds all roster members from the **Current Plan Roster** into the **Shared Roster**, if they are not already present.
-    -   **Import Current Party/Raid Group**: Adds all characters in the current party or raid group to the **Shared Roster**.
+-   **Update From Current Plan Roster**:
+    Updates class and role information from the **Current Plan Roster**. Requires roster members be present in both rosters.
+-   **Fill From Shared Roster**:
+    Adds all roster members from the **Current Plan Roster** into the **Shared Roster**, if they are not already present.
+-   **Import Current Party/Raid Group**:
+    Adds all characters in the current party or raid group to the **Shared Roster**.
 
 # Preferences Menu Button
 
@@ -352,31 +359,40 @@ All of the settings in this menu are independent of plans.
 If the cooldown durations obtained using the WoW API do not match reality, you can set custom spell cooldown durations using this menu.
 These durations are used in place of the default to draw the [Spell Cooldown Durations](#view), if enabled.
 
-## Keybindings
+## Controls
 
-### Assignment
+### Assignment Timeline
 
--   **Add Assignment**:
-    Creates a new assignment when this key is pressed when hovering over the timeline.
-    Default value is `Left Click`.
--   **Edit Assignment**:
-    Opens the [Assignment Editor](#assignment-editor) when this key is pressed when hovering over an assignment spell icon.
-    Default value is `Left Click`.
--   **Duplicate Assignment**:
-    Creates a new assignment based on the assignment being hovered over after holding, dragging, and releasing this key.
-    Default value is `Ctrl + Left Click`.
+**Add Assignment**:
+Creates a new assignment when this key is pressed when hovering over the timeline.
+Default value is `Left Click`.
+
+**Edit Assignment**:
+Opens the [Assignment Editor](#assignment-editor) when this key is pressed when hovering over an assignment spell icon.
+Default value is `Left Click`.
+
+**Duplicate Assignment**:
+Creates a new assignment based on the assignment being hovered over after holding, dragging, and releasing this key.
+Default value is `Ctrl + Left Click`.
 
 ### Timeline
 
--   **Pan**:
-    Pans the timeline to the left and right when holding this key.
-    Default value is `Right Click`.
--   **Scroll**:
-    Scrolls the timeline up and down.
-    Default value is `Mouse Scroll`.
--   **Zoom**:
-    Zooms in horizontally on the timeline.
-    Default value is `Ctrl + Mouse Scroll`.
+**Pan**:
+Pans the timeline to the left and right when holding this key.
+Default value is `Right Click`.
+
+**Scroll**:
+Scrolls the timeline up and down.
+Default value is `Mouse Scroll`.
+
+**Zoom**:
+Zooms in horizontally on the timeline.
+Default value is `Ctrl + Mouse Scroll`.
+
+**Zoom Behavior**:
+
+-   **At cursor**: Zooms in toward the position of your mouse cursor, keeping the area under the cursor in focus.
+-   **Middle of timeline**: Zooms in toward the horizontal center of the timeline, keeping the middle of the visible area in focus.
 
 ## Reminder
 
@@ -564,22 +580,15 @@ Whether to play a sound at the end of the countdown.
 **Sound to Play at Countdown End**:
 The sound to play at the end of the countdown.
 
-**Clear Trusted Characters**:
-Clears all saved trusted characters.
-You will see a confirmation dialog each time a non-trusted character sends a plan to you.
-
 ## View
 
-**Preferred Number of Assignments to Show**:
-The assignment timeline will attempt to expand or shrink to show this many rows.
+### Assignment Timeline
 
-**Preferred Number of Boss Abilities to Show**:
-The boss ability timeline will attempt to expand or shrink to show this many rows.
+**Number of Visible Rows**:
+Number of assignment rows visible before scrolling is required.
 
-**Timeline Zoom Behavior**:
-
--   **At cursor**: Zooms in toward the position of your mouse cursor, keeping the area under the cursor in focus.
--   **Middle of timeline**: Zooms in toward the horizontal center of the timeline, keeping the middle of the visible area in focus.
+**Row Height**:
+The height of individual assignment rows in the timeline (16 - 48).
 
 **Assignee Sort Priority**:
 
@@ -590,6 +599,13 @@ The boss ability timeline will attempt to expand or shrink to show this many row
 
 **Show Spell Cooldown Duration**:
 Whether to show textures representing player spell cooldown durations.
+
+### Boss Ability Timeline
+
+**Number of Visible Rows**:
+Number of boss ability rows visible before scrolling is required.
+**Row Height**:
+The height of individual boss ability rows in the timeline (16 - 48).
 
 ## Profile
 
@@ -607,6 +623,10 @@ Copies the settings from an existing profile into the **Current Profile**.
 
 **Delete a Profile**:
 Displays a confirmation dialog, and if confirmed, deletes the selected profile from the database.
+
+**Clear Trusted Characters**:
+Clears all saved trusted characters.
+You will see a confirmation dialog each time a non-trusted character sends a plan to you.
 
 # Status Bar
 
@@ -664,3 +684,4 @@ Pressing `Ctrl + C` will copy the link and close the window.
 -   `ep`: Opens the main window.
 -   `ep options`: Open the [Preferences](#preferences-menu-button) window.
 -   `ep minimap`: Toggles showing the minimap icon.
+-   `ep tut` or `ep tutorial`: Opens the [Tutorial](#tutorial).
