@@ -418,6 +418,8 @@ Otherwise, shows for 5 seconds.
 **Countdown Length**:
 How far ahead to begin showing reminders.
 
+### Messages
+
 **Enable Messages**:
 Whether to show Messages for assignments.
 
@@ -429,19 +431,34 @@ Displays example Messages that can be moved by dragging.
 -   **Expiration Only**: Only shows Messages at expiration time. Messages are displayed for 2 seconds before fading for 1.2 seconds.
 -   **With Countdown**: Messages are displayed for the duration of the countdown, including countdown text, before fading for 1.2 seconds.
 
+**Message Order**:
+
+-   **Soonest Expiration on Top**:
+    Displayed in ascending order of expiration time, with the message expiring the soonest on top.
+-   **Soonest Expiration on Bottom**:
+    Displayed in descending order of expiration time, with the message expiring the soonest on bottom.
+
+**Message Transparency**:
+Transparency of Messages (0.0 - 1.0).
+
+**Font**:
+Font to use for Message text.
+
+**Font Size**:
+Font size to use for Message text (8 - 64).
+
+**Font Outline**:
+Font outline to use for Message text.
+
+**Text Color**:
+Text Color to use for Message text.
+
 **Position**:
 
 -   **X**:
     The horizontal offset from the **Relative Anchor Point** to the **Anchor Point**.
 -   **Y**:
     The vertical offset from the **Relative Anchor Point** to the **Anchor Point**.
-
-**Message Order**:
-
--   **Soonest Expiration on Top**:
-    Messages are displayed in ascending order, with the message expiring the soonest on top.
--   **Soonest Expiration on Bottom**:
-    Messages are displayed in descending order, with the message expiring the soonest on bottom.
 
 **Anchor Point**:
 Which spot on the Message container is fixed; Bottom will expand upwards, Top downwards, Left/Right/Center from center.
@@ -457,78 +474,13 @@ The frame that the Message container is anchored to. Defaults to UIParent (scree
 **Relative Anchor Point**:
 The anchor point on the frame that the Message container is anchored to.
 
-**Font**:
-Font to use for Message text.
-
-**Font Size**:
-Font size to use for Message text (8 - 64).
-
-**Font Outline**:
-Font outline to use for Message text.
-
-**Text Color**:
-Text Color to use for Message text.
-
-**Message Transparency**:
-Transparency of Messages (0.0 - 1.0).
+### Progress Bars
 
 **Enable Progress Bars**:
 Whether to show Progress Bars for assignments.
 
 **Toggle Progress Bar Anchor**:
 Displays example Progress Bars that can be moved by dragging.
-
-**Anchor Point**:
-Which spot on the Progress Bar container is fixed; Bottom will expand upwards, Top downwards, Left/Right/Center from center.
-
-**Position**:
-
--   **X**:
-    The horizontal offset from the **Relative Anchor Point** to the **Anchor Point**.
--   **Y**:
-    The vertical offset from the **Relative Anchor Point** to the **Anchor Point**.
-
-**Bar Order**:
-
--   **Soonest Expiration on Top**:
-    Messages are displayed in ascending order, with the message expiring the soonest on top.
--   **Soonest Expiration on Bottom**:
-    Messages are displayed in descending order, with the message expiring the soonest on bottom.
-
-**Anchor Frame**:
-The frame that the Progress Bar container is anchored to. Defaults to UIParent (screen).
-
--   **Choose**:
-    Clicking this button will highlight frames you hover over.
-    `Left Click` to set the **Anchor Frame**.
-    `Right Click` to cancel.
-
-**Relative Anchor Point**:
-The anchor point on the frame that the Progress Bar container is anchored to.
-
-**Font**:
-Font to use for Progress Bar text.
-
-**Font Size**:
-Font size to use for Progress Bar text (8 - 64).
-
-**Font Outline**:
-Font outline to use for Progress Bar text.
-
-**Icon Position**
-
--   **Left**: Icon on left, text and duration on right.
--   **Right**: Icon on right, text and duration on left.
-
-**Duration Position**:
-
--   **Left**: Duration to the left of text.
--   **Right**: Duration to the right of text.
-
-**Bar Progress Type**
-
--   **Fill**: Fills Progress Bars from left to right as the countdown progresses.
--   **Drain**: Drains Progress Bars from right to left as the countdown progresses.
 
 **Bar Size**:
 The width and height of Progress Bars.
@@ -543,9 +495,6 @@ The texture to use for the foreground and background of Progress Bars.
 -   **Background Color**:
     Background color for Progress Bars.
 
-**Bar Transparency**:
-Transparency of Progress Bars (0.0 - 1.0).
-
 **Bar Border**:
 
 -   **Show Border**:
@@ -555,6 +504,148 @@ Transparency of Progress Bars (0.0 - 1.0).
 
 **Bar Spacing**:
 Spacing between Progress Bars (-1 - 100).
+
+**Bar Transparency**:
+Transparency of Progress Bars (0.0 - 1.0).
+
+**Bar Order**:
+
+-   **Soonest Expiration on Top**:
+    Displayed in ascending order of expiration time, with the bar expiring the soonest on top.
+-   **Soonest Expiration on Bottom**:
+    Displayed in descending order of expiration time, with the bar expiring the soonest on bottom.
+
+**Icon Position**:
+
+-   **Left**: Icon on left, text and duration on right.
+-   **Right**: Icon on right, text and duration on left.
+
+**Duration Position**:
+
+-   **Left**: Duration to the left of text.
+-   **Right**: Duration to the right of text.
+
+**Bar Progress Type**
+
+-   **Fill**: Fills Progress Bars from left to right as the countdown progresses.
+-   **Drain**: Drains Progress Bars from right to left as the countdown progresses.
+
+**Shrink Text to Fit**:
+Whether to attempt to shrink reminder text to fit within Progress Bars.
+Does not affect duration text size.
+
+**Font**:
+Font to use for Progress Bar text.
+
+**Font Size**:
+Font size to use for Progress Bar text (8 - 64).
+
+**Font Outline**:
+Font outline to use for Progress Bar text.
+
+**Position**:
+
+-   **X**:
+    The horizontal offset from the **Relative Anchor Point** to the **Anchor Point**.
+-   **Y**:
+    The vertical offset from the **Relative Anchor Point** to the **Anchor Point**.
+
+**Anchor Point**:
+Which spot on the Progress Bar container is fixed; Bottom will expand upwards, Top downwards, Left/Right/Center from center.
+
+**Anchor Frame**:
+The frame that the Progress Bar container is anchored to. Defaults to UIParent (screen).
+
+-   **Choose**:
+    Clicking this button will highlight frames you hover over.
+    `Left Click` to set the **Anchor Frame**.
+    `Right Click` to cancel.
+
+**Relative Anchor Point**:
+The anchor point on the frame that the Progress Bar container is anchored to.
+
+### Cooldown Icons
+
+**Enable Cooldown Icons**:
+Whether to show cooldown-style icons for spell assignments (does not apply to text only assignments).
+
+**Toggle Cooldown Icon Anchor**:
+Displays example Cooldown Icons that can be moved by dragging.
+
+**Icon Size**:
+The width and height of Cooldown Icons.
+
+**Icon Spacing**:
+Spacing between Cooldown Icons (-1 - 100).
+
+**Icon Transparency**:
+Transparency of Cooldown Icons (0.0 - 1.0).
+
+**Icon Grow Direction**:
+
+-   **Horizontal**: Cooldown Icons grow horizontally.
+-   **Vertical**: Cooldown Icons grow vertically.
+
+**Icon Order**:
+This setting changes depending on the Icon Grow Direction:
+
+-   **Horizontal**:
+    -   **Soonest Expiration on Left**:
+        Displayed in ascending order of expiration time, with the icon expiring the soonest on the left.
+    -   **Soonest Expiration on Right**:
+        Displayed in descending order of expiration time, with the icon expiring the soonest on the right.
+-   **Vertical**:
+    -   **Soonest Expiration on Top**:
+        Displayed in ascending order of expiration time, with the icon expiring the soonest on top.
+    -   **Soonest Expiration on Bottom**:
+        Displayed in descending order of expiration time, with the icon expiring the soonest on bottom.
+
+**Show Edge**:
+Whether to show the edge indicator on Cooldown Icons.
+
+**Show Swipe**:
+Whether to show the radial swipe animation on Cooldown Icons.
+
+**Show Text Beneath Icon**:
+Whether to show reminder text beneath Cooldown Icons.
+
+**Shrink Text to Fit**:
+Whether to attempt to shrink reminder text beneath Cooldown Icons to fit within the Cooldown Icon width.
+
+**Font**:
+Font to use for text beneath Cooldown Icons.
+
+**Font Size**:
+Font size to use for text beneath Cooldown Icons (8 - 64).
+
+**Font Outline**:
+Font outline to use for text beneath Cooldown Icons.
+
+**Text Color**:
+Text color to use for text beneath Cooldown Icons.
+
+**Position**:
+
+-   **X**:
+    The horizontal offset from the **Relative Anchor Point** to the **Anchor Point**.
+-   **Y**:
+    The vertical offset from the **Relative Anchor Point** to the **Anchor Point**.
+
+**Anchor Point**:
+Which spot on the Cooldown Icon container is fixed; Bottom will expand upwards, Top downwards, Left expands to the right, Right expands to the left, Center from center.
+
+**Anchor Frame**:
+The frame that the Cooldown Icon container is anchored to. Defaults to UIParent (screen).
+
+-   **Choose**:
+    Clicking this button will highlight frames you hover over.
+    `Left Click` to set the **Anchor Frame**.
+    `Right Click` to cancel.
+
+**Relative Anchor Point**:
+The anchor point on the frame that the Cooldown Icon container is anchored to.
+
+### Text to Speech
 
 **Play Text to Speech at Countdown Start**:
 Whether to play text to speech sound at the start of the countdown (i.e. Spell in x seconds).
@@ -567,6 +658,8 @@ The voice to use for Text to Speech.
 
 **Text to Speech Volume**:
 The volume to use for Text to Speech.
+
+### Sound
 
 **Play Sound at Countdown Start**:
 Whether to play a sound at the start of the countdown.
@@ -604,6 +697,7 @@ Whether to show textures representing player spell cooldown durations.
 
 **Number of Visible Rows**:
 Number of boss ability rows visible before scrolling is required.
+
 **Row Height**:
 The height of individual boss ability rows in the timeline (16 - 48).
 
