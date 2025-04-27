@@ -21,8 +21,8 @@ Adds the selected assignee to the assignment timeline with an empty assignment.
 **Assignees** are listed on the left, with **Assignment Spell Icons** drawn on the timeline to the right.
 
 -   Click the dropdown arrow beside an **Assignee** to collapse or expand their view:
-    -   **Collapsed**: Displays all spells in one row without cooldown duration textures.
-    -   **Expanded**: Shows each spell on a separate row with cooldown duration textures (if [enabled](#view)).
+    -   **Collapsed**: Displays all spells in one row without cooldown duration and charge textures.
+    -   **Expanded**: Shows each spell on a separate row with cooldown duration and charge textures (if [enabled](#view)).
 -   Use **Collapse All** and **Expand All** buttons to adjust all assignees at once.
 
 **Quick Actions**:
@@ -356,8 +356,24 @@ All of the settings in this menu are independent of plans.
 
 ## Cooldown Overrides
 
-If the cooldown durations obtained using the WoW API do not match reality, you can set custom spell cooldown durations using this menu.
-These durations are used in place of the default to draw the [Spell Cooldown Durations](#view), if enabled.
+Cooldown durations and spell charges are tracked based on your current talents by default.
+If you change talents, the timeline should update accordingly.
+If the cooldown durations or max charges obtained using the WoW API do not match reality, you can override them using this menu.
+
+**Spell**:
+A unique spell to specify custom cooldown durations and/or max charges for.
+
+**Default Duration**:
+The spell cooldown duration as returned from the WoW API.
+
+**Custom Duration**:
+Overrides the cooldown duration of the spell.
+Used in place of the default to draw [Spell Cooldown Duration And Charges](#view), if enabled.
+
+**Custom Charges**:
+Overrides the max number of charges of the spell (1-5).
+If left empty, uses charges based on current talents.
+A spell regenerating a charge is indicated by a dashed green line, which is only visible if [Show Spell Cooldown Duration And Charges](#view) is enabled.
 
 ## Controls
 
@@ -690,8 +706,8 @@ The height of individual assignment rows in the timeline (16 - 48).
 -   **Role > Alphabetical**: Healers appear first, followed by tanks and dps. Falls back to **Alphabetical**.
 -   **Role > First Appearance**: Healers appear first, followed by tanks and dps. Falls back to **First Appearance**.
 
-**Show Spell Cooldown Duration**:
-Whether to show textures representing player spell cooldown durations.
+**Show Spell Cooldown Duration And Charges**:
+Whether to show textures representing player spell cooldown durations and charges.
 
 ### Boss Ability Timeline
 
