@@ -1,4 +1,4 @@
-## `EncounterPlannerAPI.GetExternalTextAsString()`
+## `GetExternalTextAsString`
 
 Retrieve the synced external text as a string. The text is set on encounter start by sending an addon message to all raid members with the leader's external text from their "Designated External Plan" for the current boss. The text will be the same for all raid members with Encounter Planner installed.
 
@@ -10,7 +10,13 @@ None
 
 The current external text as a string, including newlines and spaces.
 
-## `EncounterPlannerAPI.GetExternalTextAsTable()`
+### Usage
+
+```
+local text = EncounterPlannerAPI.GetExternalTextAsString()
+```
+
+## `GetExternalTextAsTable`
 
 Retrieve the synced external text as a table. The text is set on encounter start by sending an addon message to all raid members with the leader's external text from their "Designated External Plan" for the current boss. The text will be the same for all raid members with Encounter Planner installed.
 
@@ -22,7 +28,13 @@ None
 
 The current external text in a table format, where each word from each line is an entry in the table (table[RowNumber][WordNumber]).
 
-## `EncounterPlannerAPI.RegisterCallback(callbackName, target, callbackFunction)`
+### Usage
+
+```
+local textTable = EncounterPlannerAPI.GetExternalTextAsTable()
+```
+
+## `RegisterCallback`
 
 Registers a callback function for the given callback name. Throws an error if parameters are invalid.
 
@@ -40,7 +52,15 @@ Registers a callback function for the given callback name. Throws an error if pa
 
 Nil
 
-## `EncounterPlannerAPI.UnregisterCallback(callbackName, target)`
+### Usage
+
+```
+local myCallbackObject = {}
+myCallbackObject.HandleExternalTextSynced = function(callbackName, ...) end
+EncounterPlannerAPI.RegisterCallback("ExternalTextSynced", myCallbackObject, "HandleExternalTextSynced")
+```
+
+## `UnregisterCallback`
 
 Unregisters a previously registered callback.
 
@@ -54,3 +74,9 @@ Unregisters a previously registered callback.
 ### Returns
 
 Nil
+
+### Usage
+
+```
+EncounterPlannerAPI.UnregisterCallback("ExternalTextSynced", myCallbackObject)
+```
