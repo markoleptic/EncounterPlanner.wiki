@@ -1,3 +1,5 @@
+# General
+
 ## `GetExternalTextAsString`
 
 Retrieve the synced external text as a string. The text is set on encounter start by sending an addon message to all raid members with the leader's external text from their "Designated External Plan" for the current boss. The text will be the same for all raid members with Encounter Planner installed.
@@ -34,17 +36,23 @@ The current external text in a table format, where each word from each line is a
 local textTable = EncounterPlannerAPI.GetExternalTextAsTable()
 ```
 
+# Callbacks
+
+## Available Callback Names and Signatures
+
+| Callback Name        | Signature                        | Description                                                                                                       |
+| -------------------- | -------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| `ExternalTextSynced` | `function(callbackName: string)` | Executed after receiving external text from the group leader, or after sending external text if the group leader. |
+
 ## `RegisterCallback`
 
 Registers a callback function for the given callback name. Throws an error if parameters are invalid.
 
 ### Parameters
 
----
-
 | Name               | Type                                      | Description                                                          |
 | ------------------ | ----------------------------------------- | -------------------------------------------------------------------- |
-| `callbackName`     | `CallbackName` (`"ExternalTextSynced"`)   | The name of the callback to register. Must be a valid callback name. |
+| `callbackName`     | `string`                                  | The name of the callback to register. Must be a valid callback name. |
 | `target`           | `table`                                   | The object to associate the callback with.                           |
 | `callbackFunction` | `string` or `function(callbackName, ...)` | Either a method name on `target` or a direct function to be called.  |
 
