@@ -1,7 +1,56 @@
-# `EncounterPlannerAPI.GetExternalTextAsString() → string`
+## `EncounterPlannerAPI.GetExternalTextAsString()`
 
-Returns the current external text as a string including newlines. The text is set on encounter start by sending an addon message to all raid members with the leader's external text from their "Designated External Plan" for the current boss. The text will be the same for all raid members with Encounter Planner installed.
+Retrieve the synced external text as a string. The text is set on encounter start by sending an addon message to all raid members with the leader's external text from their "Designated External Plan" for the current boss. The text will be the same for all raid members with Encounter Planner installed.
 
-# `EncounterPlannerAPI.GetExternalTextAsTable() → table<integer, table<integer, string>>`
+### Parameters
 
-Returns the current external text in a table format, where each word from each line is an entry in the table (table[RowNumber][WordNumber]). The text is set on encounter start by sending an addon message to all raid members with the leader's external text from their "Designated External Plan" for the current boss. The text will be the same for all raid members with Encounter Planner installed.
+None
+
+### Returns
+
+The current external text as a string, including newlines and spaces.
+
+## `EncounterPlannerAPI.GetExternalTextAsTable()`
+
+Retrieve the synced external text as a table. The text is set on encounter start by sending an addon message to all raid members with the leader's external text from their "Designated External Plan" for the current boss. The text will be the same for all raid members with Encounter Planner installed.
+
+### Parameters
+
+None
+
+### Returns
+
+The current external text in a table format, where each word from each line is an entry in the table (table[RowNumber][WordNumber]).
+
+## `EncounterPlannerAPI.RegisterCallback(callbackName, target, callbackFunction)`
+
+Registers a callback function for the given callback name. Throws an error if parameters are invalid.
+
+### Parameters
+
+---
+
+| Name               | Type                                      | Description                                                          |
+| ------------------ | ----------------------------------------- | -------------------------------------------------------------------- |
+| `callbackName`     | `CallbackName` (`"ExternalTextSynced"`)   | The name of the callback to register. Must be a valid callback name. |
+| `target`           | `table`                                   | The object to associate the callback with.                           |
+| `callbackFunction` | `string` or `function(callbackName, ...)` | Either a method name on `target` or a direct function to be called.  |
+
+### Returns
+
+Nil
+
+## `EncounterPlannerAPI.UnregisterCallback(callbackName, target)`
+
+Unregisters a previously registered callback.
+
+### Parameters
+
+| Name           | Type           | Description                                  |
+| -------------- | -------------- | -------------------------------------------- |
+| `callbackName` | `CallbackName` | The name of the callback to unregister.      |
+| `target`       | `table`        | The object the callback was registered with. |
+
+### Returns
+
+Nil
