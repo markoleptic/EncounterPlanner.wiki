@@ -121,7 +121,7 @@ The currently active plan.
 
 Denotes whether the [External Text](#external-text) of the plan should be made available to other addons or WeakAuras.
 
--   Each boss must have a unique **Designated External Plan**.
+-   Each boss + difficulty must have a unique **Designated External Plan**.
 -   Only the group leader needs to have the correct designation.
     When the encounter starts, the group leader will automatically send an addon message to everyone in the group so that everyone has the same [External Text](#external-text).
 
