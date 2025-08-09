@@ -289,21 +289,9 @@ Displays a confirmation dialog, and if confirmed, deletes the current plan.
 
 ## Change Boss
 
-Selecting a boss from this dropdown menu will do one of the following:
-
--   If the assignments are all time-based (no combat log event assignments), no dialog is presented and the plan is converted to the new boss.
--   If the plan contains any combat log event assignments, the **Changing Boss with Combat Log Event Assignments** dialog is displayed.
-    -   **Convert to Timed Assignments**:
-        Converts all assignments in the plan to timed assignments.
-        The relative combat log event times will be converted to time from the beginning of the encounter.
-        For example, if an assignment is based on a boss spell cast that usually happens 40 seconds into the encounter, and the time for the assignment is 5 seconds, the new time for the assignment will be 45 seconds.
-    -   **Replace Spells**:
-        Replaces combat log event assignment spells with those of the new boss, using the nearest spells of the new boss.
-    -   **Cancel**:
-        No changes are made.
-
-> [!CAUTION]  
-> **Convert to Timed Assignments** and **Replace Spells** are one-way actions, meaning that converting from boss A to boss B and converting back to boss A will not necessarily restore the original state.
+Selecting a boss from this dropdown menu will display the **Change Boss** dialog.
+The current plan will be duplicated, and assignments will be converted based on the phase in which they occur for the new boss.
+The conversion uses the same rules as when adding a new assignment by clicking the timeline.
 
 ## Edit Phase Timings
 
