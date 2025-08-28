@@ -138,13 +138,16 @@ Simulates reminders for the **Current Plan**.
 -   Some features may be disabled when simulating.
 -   **Enable Reminders for Plan** and [Preferences -> Reminders -> Enable Reminders](#reminder) must be checked for this to have an effect.
 
-### Send Plan to Group
+### Send Plan to Group / Propose Plan Changes
 
-Sends the **Current Plan** to the party or raid group.
-
--   Requires group leader or group assistant.
--   The person receiving the plan must either approve the plan to receive it or have the sender saved as a trusted character to automatically receive it.
--   If a receiver has not yet decided to accept or reject a plan and they are sent subsequent plans, they are placed in a queue.
+-   **Send Plan to Group**:
+    -   Sends the **Current Plan** to the party or raid group.
+    -   Requires group leader or group assistant.
+    -   The person receiving the plan must either approve the plan to receive it or have the sender saved as a trusted character to automatically receive it.
+    -   If a receiver has not yet decided to accept or reject a plan and they are sent subsequent plans, they are placed in a queue.
+-   **Propose Plan Changes**:
+    -   Sends a request to the group leader to update the **Current Plan**.
+    -   The group leader can choose which changes to accept or reject.
 
 ### External Text
 
