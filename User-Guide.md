@@ -125,6 +125,13 @@ Denotes whether the [External Text](#external-text) of the plan should be made a
 -   Only the group leader needs to have the correct designation.
     When the encounter starts, the group leader will automatically send an addon message to everyone in the group so that everyone has the same [External Text](#external-text).
 
+### External Text
+
+Clicking this button displays the **External Text Editor**.
+
+-   Lines from an imported note that were not assignments are stored as **External Text**.
+-   **External Text** can be obtained by other addons and WeakAuras using the Encounter Planner API.
+
 ### Plan Reminders
 
 Whether reminders are enabled for the **Current Plan**.
@@ -138,23 +145,17 @@ Simulates reminders for the **Current Plan**.
 -   Some features may be disabled when simulating.
 -   **Enable Reminders for Plan** and [Preferences -> Reminders -> Enable Reminders](#reminder) must be checked for this to have an effect.
 
-### Send Plan to Group / Propose Plan Changes
+### Send to Group
 
--   **Send Plan to Group**:
     -   Sends the **Current Plan** to the party or raid group.
     -   Requires group leader or group assistant.
     -   The person receiving the plan must either approve the plan to receive it or have the sender saved as a trusted character to automatically receive it.
     -   If a receiver has not yet decided to accept or reject a plan and they are sent subsequent plans, they are placed in a queue.
--   **Propose Plan Changes**:
+
+### Propose Plan Changes
+
     -   Sends a request to the group leader to update the **Current Plan**.
     -   The group leader can choose which changes to accept or reject.
-
-### External Text
-
-Clicking this button displays the **External Text Editor**.
-
--   Lines from an imported note that were not assignments are stored as **External Text**.
--   **External Text** can be obtained by other addons and WeakAuras using the Encounter Planner API.
 
 # Plan Menu Button
 
