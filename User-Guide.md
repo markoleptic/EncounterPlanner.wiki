@@ -182,9 +182,11 @@ The boss will automatically be determined if any combat log events exist:
     -   **Create New Plan**: Creates a new plan with a unique name based on the current note in MRT (`VMRT.Note.Text1`).
 -   **From Text**:
     Displays the **Import From Text** dialog.
-    Paste the note into the edit box.
-    -   **Overwrite Current Plan**: If checked, the current plan will be overwritten with the note assignment contents.
-    -   **New Plan Name**: Unique name for the plan if not overwriting the current plan.
+    Paste the note/text into the edit box.
+    -   **Import into Current Plan**: The assignments in the note/text are imported in the current plan.
+    -   **Overwrite Current Plan**: The current plan will be overwritten with the note/text assignments.
+    -   **Create New Plan**: A new plan is created for the note/text assignments.
+        -   **New Plan Name**: Unique name for the new plan to create.
 
 > [!NOTE]  
 > Non-assignment lines are saved as [External Text](#external-text) and are included with assignments when exporting.
