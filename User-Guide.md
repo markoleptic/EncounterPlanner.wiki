@@ -162,11 +162,11 @@ Simulates reminders for the **Current Plan**.
 ## New Plan
 
 Displays the **Create New Plan** dialog.
+All properties can be changed later.
 
 -   **Boss**: The boss to create the plan for.
-    This can be changed later.
+-   **Difficulty**: The difficulty for the selected boss.
 -   **Plan Name**: Unique name for the plan.
-    This can be changed later.
 
 ## Templates
 
