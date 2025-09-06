@@ -168,6 +168,24 @@ Displays the **Create New Plan** dialog.
 -   **Plan Name**: Unique name for the plan.
     This can be changed later.
 
+## Templates
+
+A template is a predefined set of assignees and spells.
+Templates can be applied to quickly add placeholders for assignees and spells to the timeline.
+
+-   **Create Template**:
+    Displays the **Create Template** dialog.
+    -   **Template Name**: Name of the template to create.
+        The Create button is disabled if a template with name already exists.
+    -   **Included assignees**: Which assignees to include in the template.
+        All assignees are included by default.
+        The Create button is disabled if no assignees are selected.
+-   **Apply Template**:
+    Select a template from the list to apply it to the current plan.
+-   **Delete Template**:
+    Select a template from the list to delete.
+    This does not affect plans that have had the template applied to them.
+
 ## Duplicate Plan
 
 Duplicates the current plan with a unique name.
