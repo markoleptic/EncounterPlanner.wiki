@@ -466,6 +466,9 @@ Displays example Messages that can be moved by dragging.
 -   **Soonest Expiration on Bottom**:
     Displayed in descending order of expiration time, with the message expiring the soonest on bottom.
 
+**Show Icon**:
+Whether to show a spell icon beside the message for spell assignments (does not apply to text only assignments).
+
 **Message Transparency**:
 Transparency of Messages (0.0 - 1.0).
 
@@ -720,6 +723,9 @@ The height of individual assignment rows in the timeline (16 - 48).
 
 **Show Spell Cooldown Duration And Charges**:
 Whether to show textures representing player spell cooldown durations and charges.
+
+**Only Show Timeline Assignments For Me**:
+Whether to only show timeline assignments that are relevant to you.
 
 ### Boss Ability Timeline
 
