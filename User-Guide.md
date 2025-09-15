@@ -30,6 +30,7 @@ Adds the selected assignee to the assignment timeline with an empty assignment.
 -   **Add an assignment**: Left-click anywhere on the timeline.
     -   If clicked beside an assignee, a new "Unknown" assignment is created.
     -   If clicked beside an assignee's spell, a new assignment is created with the matching spell.
+    -   The type of assignment created depends on the point in the fight that was clicked: Fixed time is used when possible, otherwise the earliest appropriate combat log event is chosen.
 -   **Duplicate an assignment**: `Ctrl + Drag` an **Assignment Spell Icon**.
 -   **Adjust assignment time**: Drag an **Assignment Spell Icon**.
     -   If the assignment is a combat log event assignment, the drag area is restricted to only after the boss ability.
