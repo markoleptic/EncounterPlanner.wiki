@@ -104,6 +104,16 @@ Text to display on Reminders (Messages and Progress Bars).
 **Preview**:
 Displays a preview of the **Text** that will be shown on Reminders (Messages and Progress Bars).
 
+**Reminder Overrides**:
+If checked, default reminder preferences for this assignment are overridden.
+
+-   **Hide on Spell Cast**:
+    If an assignment has a spell and is cast during the countdown, reminders for it will be hidden.
+-   **Countdown Length**:
+    How far in advance to begin showing reminders for an assignment.
+-   **Message Hold Duration**:
+    How long to keep showing Messages after the countdown has completed.
+
 **Delete Assignment**:
 Deletes the assignment without confirmation.
 
@@ -435,17 +445,16 @@ Whether to only show assignment reminders that are relevant to you.
 > [!CAUTION]  
 > You will see all reminders for everyone in the plan if this is not checked.
 
-**Hide or Cancel if Spell on Cooldown**:
-If an assignment is a spell and it already on cooldown, the reminder will not be shown.
-If the spell is cast during the reminder countdown, it will be cancelled.
-
 **Glow Frame for Targeted Spells**:
 Glows the unit frame of the target at the end of the countdown.
 If the assignment has a spell ID, the frame will glow until the spell is cast on the target, up to a maximum of 10 seconds.
 Otherwise, shows for 5 seconds.
 
+**Hide on Spell Cast**:
+If an assignment has a spell and is cast during the countdown, reminders for it will be hidden.
+
 **Countdown Length**:
-How far ahead to begin showing reminders.
+How far in advance to begin showing reminders for an assignment.
 
 ### Messages
 
@@ -466,6 +475,9 @@ Displays example Messages that can be moved by dragging.
     Displayed in ascending order of expiration time, with the message expiring the soonest on top.
 -   **Soonest Expiration on Bottom**:
     Displayed in descending order of expiration time, with the message expiring the soonest on bottom.
+
+**Message Hold Duration**:
+How long to keep showing Messages after the countdown has completed.
 
 **Show Icon**:
 Whether to show a spell icon beside the message for spell assignments (does not apply to text only assignments).
