@@ -2,7 +2,7 @@
 
 ## `GetExternalTextAsString`
 
-Retrieve the synced external text as a string. The text is set on encounter start by sending an addon message to all raid members with the leader's external text from their "Designated External Plan" for the current boss. The text will be the same for all raid members with Encounter Planner installed.
+Retrieve the external text as a string. The text will be the same for all raid members as long as their plan is up to date.
 
 ### Parameters
 
@@ -20,7 +20,7 @@ local text = EncounterPlannerAPI.GetExternalTextAsString()
 
 ## `GetExternalTextAsTable`
 
-Retrieve the synced external text as a table. The text is set on encounter start by sending an addon message to all raid members with the leader's external text from their "Designated External Plan" for the current boss. The text will be the same for all raid members with Encounter Planner installed.
+Retrieve the external text as a table. The text will be the same for all raid members as long as their plan is up to date.
 
 ### Parameters
 
@@ -40,9 +40,9 @@ local textTable = EncounterPlannerAPI.GetExternalTextAsTable()
 
 ## Available Callback Names and Signatures
 
-| Callback Name        | Signature                        | Description                                                                                                       |
-| -------------------- | -------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `ExternalTextSynced` | `function(callbackName: string)` | Executed after receiving external text from the group leader, or after sending external text if the group leader. |
+| Callback Name        | Signature                        | Description                                           |
+| -------------------- | -------------------------------- | ----------------------------------------------------- |
+| `ExternalTextSynced` | `function(callbackName: string)` | LIKELY TO BE DEPRECATED SOON. Will never be executed. |
 
 ## `RegisterCallback`
 
