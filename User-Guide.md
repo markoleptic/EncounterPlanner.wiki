@@ -1,5 +1,14 @@
 To open the main window, type `/ep` in a chat window or left click on the minimap icon.
 
+# Midnight Changes
+
+As a result of the addon changes in Midnight, several functionalities are marked as **SOON TO BE DEPRECATED**.
+They will still appear in the user interface until the dust has settled, but they will not do anything and should not cause any errors even if they are present in a plan.
+
+- Combat Log Event triggers (assignment type)
+- Glow Frame for Targeted Spells (reminder option)
+- Hide on Spell Cast (reminder option)
+
 # Boss Timeline
 
 ![BossTimeline](https://github.com/user-attachments/assets/5c4e7ace-b88c-424c-864a-fbde5d0ff468)
@@ -49,7 +58,7 @@ Adds the selected assignee to the assignment timeline with an empty assignment.
 Defines what activates an assignment.
 
 -   **Fixed Time**: Triggered at a set time from the encounter start.
--   **Combat Log Event**:
+-   **Combat Log Event** (**SOON TO BE DEPRECATED**):
     Triggered by specific combat events:
     -   **Spell Cast Success** (SPELL_CAST_SUCCESS)
     -   **Spell Cast Start** (SPELL_CAST_START)
@@ -200,6 +209,10 @@ Templates can be applied to quickly add placeholders for assignees and spells to
 ## Duplicate Plan
 
 Duplicates the current plan with a unique name.
+
+## Duplicate Plan and Convert to Timed
+
+Duplicates the current plan with a unique name and converts all combat log event assignments to timed assignments.
 
 ## Import
 
@@ -445,12 +458,12 @@ Whether to only show assignment reminders that are relevant to you.
 > [!CAUTION]  
 > You will see all reminders for everyone in the plan if this is not checked.
 
-**Glow Frame for Targeted Spells**:
+**Glow Frame for Targeted Spells** (**SOON TO BE DEPRECATED**):
 Glows the unit frame of the target at the end of the countdown.
 If the assignment has a spell ID, the frame will glow until the spell is cast on the target, up to a maximum of 10 seconds.
 Otherwise, shows for 5 seconds.
 
-**Hide on Spell Cast**:
+**Hide on Spell Cast** (**SOON TO BE DEPRECATED**):
 If an assignment has a spell and is cast during the countdown, reminders for it will be hidden.
 
 **Countdown Length**:
