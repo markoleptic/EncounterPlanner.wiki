@@ -390,7 +390,9 @@ It is independent of plans.
 Clicking this button opens the **Preferences** window.
 All of the settings in this menu are independent of plans.
 
-## Cooldown Overrides
+## Spells
+
+### Cooldown Overrides
 
 Cooldown durations and spell charges are tracked based on your current talents by default.
 If you change talents, the timeline should update accordingly.
@@ -410,6 +412,31 @@ Used in place of the default to draw [Spell Cooldown Duration And Charges](#view
 Overrides the max number of charges of the spell (1-5).
 If left empty, uses charges based on current talents.
 A spell regenerating a charge is indicated by a dashed green line, which is only visible if [Show Spell Cooldown Duration And Charges](#view) is enabled.
+
+### Manually Added Spells
+
+If a spell you wish to use for an assignment does not exist, you can add your own here.
+
+**Spell ID**:
+A valid spell ID that does not already exist.
+Disabled if spell is successfully added.
+If the text changes to "Duplicate" after typing in a spell ID, it already exists in the default or manually added spells.
+
+**Spell**:
+Icon and name of the spell.
+
+**Category**:
+The category in which the spell will appear in dropdown menus.
+
+**Class**:
+The class that can use this spell.
+This affects who can be assigned this spell when the assignee's class is known.
+Disabled/unused if the Category is Racial or Consumable.
+
+**Roles**:
+The role(s) that can use this spell.
+This affects who can be assigned this spell when the assignee's role is known.
+Disabled/unused if the Category is Racial or Consumable.
 
 ## Controls
 
