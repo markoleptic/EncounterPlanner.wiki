@@ -210,10 +210,6 @@ Templates can be applied to quickly add placeholders for assignees and spells to
 
 Duplicates the current plan with a unique name.
 
-## Duplicate Plan and Convert to Timed
-
-Duplicates the current plan with a unique name and converts all combat log event assignments to timed assignments.
-
 ## Import
 
 One of the benefits of using Encounter Planner is not dealing with note syntax anymore, but you can still import notes from other addons or tools such as MRT, Viserio Cooldowns, or Viserio healing spreadsheets.
