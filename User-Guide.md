@@ -434,6 +434,35 @@ The role(s) that can use this spell.
 This affects who can be assigned this spell when the assignee's role is known.
 Disabled/unused if the Category is Racial or Consumable.
 
+**Import**:
+Import spells that don't already exist in the spell database using plain text.
+
+- Existing spells are skipped.
+Spells are separated by new lines.
+- The expected format is: `{spell ID} {class file name} {roles (comma-separated)} {spell category}`.
+  - Roles:
+    - role:damager
+    - role:healer
+    - role:tank
+  - Categories:
+    - Core = 1,
+    - Group Utility = 2,
+    - Personal Defensive = 3,
+    - External Defensive = 4,
+    - Other = 5,
+    - Racial = 6,
+    - Consumable = 7,
+
+- **Example**:
+
+    ```txt
+    1262036 MAGE role:damager 2
+    1249266 DEMONHUNTER role:damager,role:tank 2
+    ```
+
+**Export**:
+Export manually added spells to plain text.
+
 ## Controls
 
 ### Assignment Timeline
